@@ -13,6 +13,22 @@ notebooks:
     estimated_time: 5
     languages:
       - en-US
+  - path: 3D Models.ipynb
+    title: 3D Models
+    category: libraries
+    tags:
+      - graphics3d
+    stable_id: D3EBE2C8-61EB-4599-AEF8-7D693DBCA4CD
+    stable_version: 1.0.0
+    topics:
+      - 3d-worlds
+    level: 2
+    requires:
+      - keyboard
+    description: 'Bring characters and props into a 3D scene: load .glb models, size and turn them, play their animations, walk a robot around, launch a truck with physics, and use models of your own.'
+    estimated_time: 30
+    languages:
+      - en-US
   - path: 3D Physics.ipynb
     title: 3D Physics
     category: libraries
