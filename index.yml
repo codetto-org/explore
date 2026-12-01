@@ -907,3 +907,21 @@ notebooks:
     estimated_time: 20
     languages:
       - en-US
+  - path: Word2Vec.ipynb
+    title: Word2Vec
+    category: concepts
+    tags:
+      - numpy
+      - scikit-learn
+      - matplotlib
+      - huggingface
+    stable_id: B12AD3DE-CF26-4E76-A0FD-B66102C1783F
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 3
+    requires:
+      - internet
+    description: 'Explore word embeddings from Google News: similar words, similarity scores, vector arithmetic and a 2D map.'
+    languages:
+      - en-US
