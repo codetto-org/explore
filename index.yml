@@ -626,6 +626,23 @@ notebooks:
     estimated_time: 25
     languages:
       - en-US
+  - path: Pre-trained GPT-2.ipynb
+    title: Pre-trained GPT-2
+    category: concepts
+    tags:
+      - onnxruntime
+      - numpy
+      - huggingface
+    stable_id: 22E943A4-7D61-48C4-9B51-737AD8952882
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 3
+    requires:
+      - internet
+    description: 'Explore how GPT-2 completes text: byte pair encoding, logits, and sampling with temperature, top-k and top-p.'
+    languages:
+      - en-US
   - path: Connecting to a microbit.ipynb
     title: Programming a micro:bit
     category: libraries
@@ -871,6 +888,24 @@ notebooks:
       - sound
     description: 'Make the computer talk with audio.speak: how text-to-speech works in the browser, the voices you can choose, and blocking vs non-blocking calls.'
     estimated_time: 20
+    languages:
+      - en-US
+  - path: Translation Transformer.ipynb
+    title: Translation Transformer
+    category: concepts
+    tags:
+      - onnxruntime
+      - sentencepiece
+      - numpy
+      - huggingface
+    stable_id: 4B57CF3A-0068-4329-BA74-904E54B5C742
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 3
+    requires:
+      - internet
+    description: 'Translate French to English with a small transformer (opus-mt-fr-en): tokenize, encode, and generate the translation one token at a time.'
     languages:
       - en-US
   - path: Using the OpenAI SDK.ipynb
