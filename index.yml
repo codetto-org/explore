@@ -350,6 +350,17 @@ notebooks:
     estimated_time: 10
     languages:
       - en-US
+  - path: Hello, World!.ipynb
+    title: Hello, World!
+    category: concepts
+    tags: []
+    stable_id: 4B198B53-B896-4CFD-8015-041A64C15339
+    stable_version: 1.0.0
+    level: 1
+    description: 'Run your first Python code and learn how notebooks work: cells, output, shared variables, charts and errors.'
+    estimated_time: 15
+    languages:
+      - en-US
   - path: Image Segmentation.ipynb
     title: Image Segmentation
     category: concepts
