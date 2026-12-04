@@ -940,6 +940,25 @@ notebooks:
     estimated_time: 10
     languages:
       - en-US
+  - path: Structured Outputs.ipynb
+    title: Structured Outputs
+    category: concepts
+    tags:
+      - openai
+      - openrouter
+      - pydantic
+    stable_id: AF3F7DEA-9793-4D13-9D82-F23713CC948A
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: 'Get a model''s answer back as data your code can use: describe its shape with Pydantic, then plan a walking tour and work out how far it goes.'
+    estimated_time: 30
+    languages:
+      - en-US
   - path: Text to Speech.ipynb
     title: Text to Speech
     category: libraries
@@ -953,6 +972,24 @@ notebooks:
     requires:
       - sound
     description: 'Make the computer talk with audio.speak: how text-to-speech works in the browser, the voices you can choose, and blocking vs non-blocking calls.'
+    estimated_time: 20
+    languages:
+      - en-US
+  - path: Token Streaming.ipynb
+    title: Token Streaming
+    category: concepts
+    tags:
+      - openai
+      - openrouter
+    stable_id: 7A6DA3D2-F700-4CE6-849F-B58E7EF29F8E
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: Stream a model's reply as it's written, measure the time to first token, and look inside the chunks a stream arrives in.
     estimated_time: 20
     languages:
       - en-US
