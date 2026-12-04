@@ -103,6 +103,24 @@ notebooks:
     estimated_time: 30
     languages:
       - en-US
+  - path: Completion vs. Instruction-Tuned Models.ipynb
+    title: Completion vs. Instruction-Tuned Models
+    category: concepts
+    tags:
+      - onnxruntime
+      - numpy
+      - huggingface
+    stable_id: BD151521-CBA9-4BB5-B37B-A7271FAEC172
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 3
+    requires:
+      - internet
+    description: Run a completion model and its instruction-tuned twin side by side, and see how chat templates turn a text predictor into an assistant.
+    estimated_time: 30
+    languages:
+      - en-US
   - path: Creating a 3D Scene.ipynb
     title: Creating a 3D Scene
     category: libraries
