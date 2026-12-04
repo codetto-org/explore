@@ -89,6 +89,43 @@ notebooks:
     languages:
       - en-US
       - ta-IN
+  - path: Chat Completions with OpenAI.ipynb
+    title: Chat Completions with OpenAI
+    category: concepts
+    tags:
+      - openai
+      - httpx
+    stable_id: 8E6658F0-ABA8-436E-8CC7-72C8DD43685C
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: 'Look inside the Chat Completions API: the request your code sends to OpenAI, the response that comes back, and what a conversation costs in tokens.'
+    estimated_time: 25
+    languages:
+      - en-US
+  - path: Chat Completions with OpenRouter.ipynb
+    title: Chat Completions with OpenRouter
+    category: concepts
+    tags:
+      - openai
+      - httpx
+      - openrouter
+    stable_id: 1DBD0E3D-C87E-473B-BECA-8C972A8E2C47
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: Send the same Chat Completions request to models from OpenAI, Anthropic, Google, Qwen and DeepSeek through OpenRouter, and compare their answers.
+    estimated_time: 25
+    languages:
+      - en-US
   - path: Chess.ipynb
     title: Chess with python-chess
     category: libraries
@@ -943,7 +980,7 @@ notebooks:
     tags:
       - openai
     stable_id: 26056657-3785-482A-8408-C85C447D8D25
-    stable_version: 1.1.0
+    stable_version: 1.2.0
     topics:
       - ai-ml
     level: 2
