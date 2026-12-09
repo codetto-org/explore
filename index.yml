@@ -67,6 +67,24 @@ notebooks:
     estimated_time: 30
     languages:
       - en-US
+  - path: AI Agents.ipynb
+    title: AI Agents
+    category: concepts
+    tags:
+      - openai
+      - openai-agents
+    stable_id: 7C1E4B2A-9D3F-4A6E-B8C5-2F0A1D7E9B34
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: 'Build an AI agent that uses Python functions as tools: first by hand, with a loop around the OpenAI SDK, then with the OpenAI Agents SDK, adding handoffs between agents and streaming.'
+    estimated_time: 40
+    languages:
+      - en-US
   - path: CartPole.ipynb
     title: CartPole
     category: projects
