@@ -586,6 +586,23 @@ notebooks:
     estimated_time: 30
     languages:
       - en-US
+  - path: OpenAI Responses API.ipynb
+    title: OpenAI Responses API
+    category: libraries
+    tags:
+      - openai
+    stable_id: 3B175BFB-D071-4F9B-9F46-CF4E2E9150AF
+    stable_version: 1.0.0
+    topics:
+      - ai-ml
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: 'Use OpenAI''s Responses API from Python: read a reply as a list of items, choose how hard a model thinks and read a summary of its reasoning, let OpenAI remember the conversation, stream events, and search the web with a built-in tool.'
+    estimated_time: 30
+    languages:
+      - en-US
   - path: OpenCV.ipynb
     title: OpenCV
     category: libraries
