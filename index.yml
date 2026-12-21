@@ -87,6 +87,30 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: Agent Memory.ipynb
+    title: Agent Memory
+    category: concepts
+    tags:
+      - openai-agents
+      - openai
+      - sqlite
+    stable_id: E3A1C9D2-5B7F-4E08-9C6A-1D4F2B8E7A53
+    stable_version: 1.0.0
+    topics:
+      - language-models
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: 'Give an AI agent memory: send the conversation back by hand, then use the OpenAI Agents SDK''s sessions to keep it in a SQLite database, see what it costs in tokens, and add long-term memory with tools.'
+    estimated_time: 35
+    i18n:
+      es-MX:
+        title: Memoria de los agentes
+        description: 'Dale memoria a un agente de IA: devuelve la conversación a mano, luego usa las sesiones del SDK de agentes de OpenAI para guardarla en una base de datos SQLite, mira lo que cuesta en tokens y añade memoria a largo plazo con herramientas.'
+    languages:
+      - en-US
+      - es-MX
   - path: AI Agents.ipynb
     title: AI Agents
     category: concepts
@@ -657,6 +681,30 @@ notebooks:
       es-MX:
         title: Matplotlib
         description: Convierte números en gráficos con Matplotlib, la biblioteca de visualización más popular de Python.
+    languages:
+      - en-US
+      - es-MX
+  - path: MCP Servers.ipynb
+    title: MCP Servers
+    category: concepts
+    tags:
+      - openai-agents
+      - openai
+      - mcp
+    stable_id: 4F9B2E61-A3D8-4C57-B1E0-7A6C5D3F9E28
+    stable_version: 1.0.0
+    topics:
+      - language-models
+    level: 2
+    requires:
+      - api-key
+      - internet
+    description: Write a Model Context Protocol (MCP) server with FastMCP, connect an OpenAI Agents SDK agent to it, approve or reject its tool calls, then connect to a public MCP server on the internet.
+    estimated_time: 40
+    i18n:
+      es-MX:
+        title: Servidores MCP
+        description: Escribe un servidor del Model Context Protocol (MCP) con FastMCP, conecta a él un agente del SDK de agentes de OpenAI, aprueba o rechaza sus llamadas a herramientas y luego conéctate a un servidor MCP público en internet.
     languages:
       - en-US
       - es-MX
