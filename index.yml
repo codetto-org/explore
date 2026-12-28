@@ -606,6 +606,22 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: How Diffusion Works.ipynb
+    title: How Diffusion Works
+    category: concepts
+    tags:
+      - numpy
+      - matplotlib
+      - stable-diffusion
+    stable_id: 8CC1596F-4D64-4E35-A75A-8BAA90B68CBA
+    stable_version: 1.0.0
+    topics:
+      - image-generation
+    level: 2
+    description: Add noise to a photo with NumPy, then step through Stable Diffusion's denoising frames to watch a picture appear out of noise, one step at a time.
+    estimated_time: 30
+    languages:
+      - en-US
   - path: Image Segmentation.ipynb
     title: Image Segmentation
     category: concepts
