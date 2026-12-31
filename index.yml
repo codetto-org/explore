@@ -306,6 +306,20 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: Decorators and Async.ipynb
+    title: Decorators and Async
+    category: concepts
+    tags:
+      - asyncio
+    stable_id: 5D9C27E4-8B13-4F6A-9E70-C42A81F3D6B5
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+    level: 2
+    description: Find out what @, with, async and await mean, the four pieces of Python that AI agents are built from, and use them to write a tiny agent of your own.
+    estimated_time: 40
+    languages:
+      - en-US
   - path: Depth Estimation.ipynb
     title: Depth Estimation
     category: concepts
@@ -748,6 +762,19 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: Lists, Loops and Functions.ipynb
+    title: Lists, Loops and Functions
+    category: concepts
+    tags: []
+    stable_id: 9A4E61C7-2D58-4B0F-B1E3-70F6C85A2D94
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+    level: 1
+    description: Learn the three ideas behind almost every Python program, along with making decisions, and use them to write a small chatbot.
+    estimated_time: 40
+    languages:
+      - en-US
   - path: Matplotlib.ipynb
     title: Matplotlib
     category: libraries
