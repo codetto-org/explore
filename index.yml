@@ -173,8 +173,17 @@ notebooks:
       - internet
     description: Fetch live weather from the internet, handle requests that fail, and see what really gets sent when a program talks to an AI model.
     estimated_time: 30
+    i18n:
+      es-MX:
+        title: Llamar a APIs web
+        description: Obtén el tiempo en vivo desde internet, maneja las solicitudes que fallan y descubre qué se envía de verdad cuando un programa habla con un modelo de IA.
+      hi-IN:
+        title: वेब API का इस्तेमाल
+        description: इंटरनेट से मौसम की ताज़ा जानकारी लें, नाकाम होने वाले अनुरोधों को संभालें, और देखें कि जब कोई प्रोग्राम AI मॉडल से बात करता है तो असल में क्या भेजा जाता है।
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: CartPole.ipynb
     title: CartPole
     category: projects
@@ -278,8 +287,17 @@ notebooks:
     level: 2
     description: Write your own classes, build on other people's, and use type hints and Pydantic to describe and check data, the way AI libraries do.
     estimated_time: 40
+    i18n:
+      es-MX:
+        title: Clases y anotaciones de tipo
+        description: Escribe tus propias clases, amplía las de otras personas y usa anotaciones de tipo y Pydantic para describir y comprobar datos, como hacen las bibliotecas de IA.
+      hi-IN:
+        title: क्लास और टाइप हिंट
+        description: अपनी क्लास लिखें, दूसरों की क्लास को आगे बढ़ाएँ, और टाइप हिंट और Pydantic से डेटा का रूप बताएँ और उसे जाँचें, ठीक वैसे जैसे AI लाइब्रेरियाँ करती हैं।
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: Completion vs. Instruction-Tuned Models.ipynb
     title: Completion vs. Instruction-Tuned Models
     category: concepts
@@ -334,8 +352,17 @@ notebooks:
     level: 2
     description: Find out what @, with, async and await mean, the four pieces of Python that AI agents are built from, and use them to write a tiny agent of your own.
     estimated_time: 40
+    i18n:
+      es-MX:
+        title: Decoradores y async
+        description: Descubre qué significan @, with, async y await, las cuatro piezas de Python con las que se construyen los agentes de IA, y úsalas para escribir tu propio agente en miniatura.
+      hi-IN:
+        title: डेकोरेटर और async
+        description: जानें कि @, with, async और await का क्या मतलब है, यानी Python के वे चार हिस्से जिनसे AI एजेंट बनते हैं, और इनसे अपना एक छोटा-सा एजेंट लिखें।
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: Depth Estimation.ipynb
     title: Depth Estimation
     category: concepts
@@ -371,8 +398,17 @@ notebooks:
     level: 1
     description: 'Learn to read, build and explore nested data in Python: dictionaries, lists of dictionaries and JSON, ending with the messages that AI chat models send and receive.'
     estimated_time: 30
+    i18n:
+      es-MX:
+        title: Diccionarios y JSON
+        description: 'Aprende a leer, crear y explorar datos anidados en Python: diccionarios, listas de diccionarios y JSON, hasta llegar a los mensajes que envían y reciben los modelos de chat de IA.'
+      hi-IN:
+        title: डिक्शनरी और JSON
+        description: 'Python में एक के अंदर एक रखे डेटा को पढ़ना, बनाना और खंगालना सीखें: डिक्शनरी, डिक्शनरी की लिस्ट और JSON, और आखिर में वे संदेश जो AI चैट मॉडल भेजते और पाते हैं।'
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: Drawing on a Canvas.ipynb
     title: Drawing on a Canvas
     category: libraries
@@ -428,9 +464,13 @@ notebooks:
       es-MX:
         title: Variables de entorno
         description: Aprende qué son las variables de entorno, lee una desde Python y luego crea la tuya en la página Configuración y úsala en tu código.
+      hi-IN:
+        title: पर्यावरण चर
+        description: जानें कि पर्यावरण चर (environment variables) क्या होते हैं, Python से एक को पढ़ें, फिर सेटिंग्स पेज पर अपना खुद का चर बनाएँ और उसे कोड में इस्तेमाल करें।
     languages:
       - en-US
       - es-MX
+      - hi-IN
   - path: Face Detection.ipynb
     title: Face Detection
     category: concepts
@@ -656,9 +696,13 @@ notebooks:
       es-MX:
         title: ¡Hola, mundo!
         description: 'Ejecuta tu primer código de Python y aprende cómo funcionan los cuadernos: celdas, resultados, variables compartidas, gráficos y errores.'
+      hi-IN:
+        title: नमस्ते, दुनिया!
+        description: 'अपना पहला Python कोड चलाएँ और जानें कि नोटबुक कैसे काम करती हैं: सेल, आउटपुट, साझा चर, चार्ट और त्रुटियाँ।'
     languages:
       - en-US
       - es-MX
+      - hi-IN
   - path: How Diffusion Works.ipynb
     title: How Diffusion Works
     category: concepts
@@ -691,8 +735,17 @@ notebooks:
       - internet
     description: Find, check and download AI models and datasets from the Hugging Face Hub, then run a model that recognizes what's in a photo.
     estimated_time: 30
+    i18n:
+      es-MX:
+        title: Hugging Face Hub
+        description: Busca, revisa y descarga modelos de IA y conjuntos de datos del Hugging Face Hub, y luego ejecuta un modelo que reconoce qué hay en una foto.
+      hi-IN:
+        title: Hugging Face Hub
+        description: Hugging Face Hub पर AI मॉडल और डेटासेट ढूँढें, उन्हें परखें और डाउनलोड करें, फिर एक ऐसा मॉडल चलाएँ जो पहचानता है कि फ़ोटो में क्या है।
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: Image Segmentation.ipynb
     title: Image Segmentation
     category: concepts
@@ -789,8 +842,17 @@ notebooks:
     level: 1
     description: Learn the three ideas behind almost every Python program, along with making decisions, and use them to write a small chatbot.
     estimated_time: 40
+    i18n:
+      es-MX:
+        title: Listas, bucles y funciones
+        description: Aprende las tres ideas que hay detrás de casi todos los programas de Python, además de cómo tomar decisiones, y úsalas para escribir un pequeño chatbot.
+      hi-IN:
+        title: लिस्ट, लूप और फ़ंक्शन
+        description: लगभग हर Python प्रोग्राम के पीछे की तीन बातें सीखें, साथ में फ़ैसले लेना भी, और इनसे एक छोटा चैटबॉट लिखें।
     languages:
       - en-US
+      - es-MX
+      - hi-IN
   - path: Matplotlib.ipynb
     title: Matplotlib
     category: libraries
@@ -1110,8 +1172,12 @@ notebooks:
       hi-IN:
         title: C प्रोग्रामरों के लिए Python
         description: C पहले से आती है? देखिए Python चर, ब्लॉक, लूप, ऐरे, डिक्शनरी, स्ट्रिंग, फ़ंक्शन, मेमोरी और त्रुटियों को कैसे संभालता है, आपकी जानी-पहचानी C के साथ-साथ उसकी जगह लेने वाले Python के साथ।
+      es-MX:
+        title: Python para programadores de C
+        description: ¿Ya sabes C? Descubre cómo maneja Python las variables, los bloques, los bucles, los arreglos, los diccionarios, las cadenas, las funciones, la memoria y los errores, con el C que conoces junto al Python que lo reemplaza.
     languages:
       - en-US
+      - es-MX
       - hi-IN
   - path: Python for Java Programmers.ipynb
     title: Python for Java Programmers
@@ -1129,8 +1195,12 @@ notebooks:
       hi-IN:
         title: Java प्रोग्रामरों के लिए Python
         description: Java पहले से आती है? देखिए Python टाइप, ब्लॉक, लूप, कलेक्शन, फ़ंक्शन, क्लास और exceptions को कैसे संभालता है, आपकी जानी-पहचानी Java के साथ-साथ उसकी जगह लेने वाले Python के साथ।
+      es-MX:
+        title: Python para programadores de Java
+        description: ¿Ya sabes Java? Descubre cómo maneja Python los tipos, los bloques, los bucles, las colecciones, las funciones, las clases y las excepciones, con el Java que conoces junto al Python que lo reemplaza.
     languages:
       - en-US
+      - es-MX
       - hi-IN
   - path: QR Codes.ipynb
     title: QR Codes
