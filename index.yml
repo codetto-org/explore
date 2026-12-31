@@ -1058,6 +1058,34 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: Python for C Programmers.ipynb
+    title: Python for C Programmers
+    category: concepts
+    tags:
+      - c
+    stable_id: AE5C2F1E-FD63-4E4C-9052-494E44AA5483
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+    level: 1
+    description: Already know C? See how Python handles variables, blocks, loops, arrays, strings, functions, memory and errors, with the C you know beside the Python that replaces it.
+    estimated_time: 30
+    languages:
+      - en-US
+  - path: Python for Java Programmers.ipynb
+    title: Python for Java Programmers
+    category: concepts
+    tags:
+      - java
+    stable_id: 214A1D89-EAED-4A44-97E5-DC351582CD11
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+    level: 1
+    description: Already know Java? See how Python handles types, blocks, loops, collections, functions, classes and exceptions, with the Java you know beside the Python that replaces it.
+    estimated_time: 30
+    languages:
+      - en-US
   - path: QR Codes.ipynb
     title: QR Codes
     category: libraries
