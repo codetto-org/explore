@@ -315,6 +315,20 @@ notebooks:
     languages:
       - en-US
       - es-MX
+  - path: Dictionaries and JSON.ipynb
+    title: Dictionaries and JSON
+    category: concepts
+    tags:
+      - json
+    stable_id: DDCD9F2A-3E0B-4C41-9B57-6A1F0C8E72D4
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+    level: 1
+    description: 'Learn to read, build and explore nested data in Python: dictionaries, lists of dictionaries and JSON, ending with the messages that AI chat models send and receive.'
+    estimated_time: 30
+    languages:
+      - en-US
   - path: Drawing on a Canvas.ipynb
     title: Drawing on a Canvas
     category: libraries
@@ -614,6 +628,24 @@ notebooks:
       - image-generation
     level: 2
     description: Add noise to a photo with NumPy, then step through Stable Diffusion's denoising frames to watch a picture appear out of noise, one step at a time.
+    estimated_time: 30
+    languages:
+      - en-US
+  - path: Hugging Face Hub.ipynb
+    title: Hugging Face Hub
+    category: concepts
+    tags:
+      - huggingface
+      - onnxruntime
+    stable_id: 7B0E4C55-9D1A-4F6E-8C23-F5A2D97B1E60
+    stable_version: 1.0.0
+    topics:
+      - python-essentials
+      - machine-learning
+    level: 2
+    requires:
+      - internet
+    description: Find, check and download AI models and datasets from the Hugging Face Hub, then run a model that recognizes what's in a photo.
     estimated_time: 30
     languages:
       - en-US
@@ -1058,16 +1090,16 @@ notebooks:
     tags:
       - c
     stable_id: AE5C2F1E-FD63-4E4C-9052-494E44AA5483
-    stable_version: 1.0.0
+    stable_version: 1.1.0
     topics:
       - python-essentials
     level: 1
-    description: Already know C? See how Python handles variables, blocks, loops, arrays, strings, functions, memory and errors, with the C you know beside the Python that replaces it.
-    estimated_time: 30
+    description: Already know C? See how Python handles variables, blocks, loops, arrays, dictionaries, strings, functions, memory and errors, with the C you know beside the Python that replaces it.
+    estimated_time: 40
     i18n:
       hi-IN:
         title: C प्रोग्रामरों के लिए Python
-        description: C पहले से आती है? देखिए Python चर, ब्लॉक, लूप, ऐरे, स्ट्रिंग, फ़ंक्शन, मेमोरी और त्रुटियों को कैसे संभालता है, आपकी जानी-पहचानी C के साथ-साथ उसकी जगह लेने वाले Python के साथ।
+        description: C पहले से आती है? देखिए Python चर, ब्लॉक, लूप, ऐरे, डिक्शनरी, स्ट्रिंग, फ़ंक्शन, मेमोरी और त्रुटियों को कैसे संभालता है, आपकी जानी-पहचानी C के साथ-साथ उसकी जगह लेने वाले Python के साथ।
     languages:
       - en-US
       - hi-IN
