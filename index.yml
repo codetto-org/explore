@@ -1070,8 +1070,13 @@ notebooks:
     level: 1
     description: Already know C? See how Python handles variables, blocks, loops, arrays, strings, functions, memory and errors, with the C you know beside the Python that replaces it.
     estimated_time: 30
+    i18n:
+      hi-IN:
+        title: C प्रोग्रामरों के लिए Python
+        description: C पहले से आती है? देखिए Python चर, ब्लॉक, लूप, ऐरे, स्ट्रिंग, फ़ंक्शन, मेमोरी और त्रुटियों को कैसे संभालता है, आपकी जानी-पहचानी C के साथ-साथ उसकी जगह लेने वाले Python के साथ।
     languages:
       - en-US
+      - hi-IN
   - path: Python for Java Programmers.ipynb
     title: Python for Java Programmers
     category: concepts
@@ -1084,8 +1089,13 @@ notebooks:
     level: 1
     description: Already know Java? See how Python handles types, blocks, loops, collections, functions, classes and exceptions, with the Java you know beside the Python that replaces it.
     estimated_time: 30
+    i18n:
+      hi-IN:
+        title: Java प्रोग्रामरों के लिए Python
+        description: Java पहले से आती है? देखिए Python टाइप, ब्लॉक, लूप, कलेक्शन, फ़ंक्शन, क्लास और exceptions को कैसे संभालता है, आपकी जानी-पहचानी Java के साथ-साथ उसकी जगह लेने वाले Python के साथ।
     languages:
       - en-US
+      - hi-IN
   - path: QR Codes.ipynb
     title: QR Codes
     category: libraries
